@@ -14,19 +14,19 @@ según las necesidades de cada institución. La versión `0.7.16` incorpora un c
 una experiencia de uso estable, eficiente e intuitiva, estableciendo una base sólida para futuras ampliaciones y mejoras del sistema.
 
 ### Pantalla principal.
-<img width="1912" height="873" alt="image" src="https://github.com/user-attachments/assets/47a6e609-de8f-43d6-9098-2fe0a3d1eb20" />
+<img width="1912" height="873" alt="Captura de pantalla 2026-07-03 174731" src="https://github.com/user-attachments/assets/97ac8131-febe-4e63-a238-dcce74961d45" />
 
 ### Listado de cursos A, B, C.
-<img width="1902" height="845" alt="image" src="https://github.com/user-attachments/assets/c0f2ebb9-3290-45de-af76-5451ff0c734b" />
+<img width="1902" height="845" alt="Captura de pantalla 2026-07-03 174619" src="https://github.com/user-attachments/assets/fde769c9-7a44-4ff2-b93f-8ba665c5d13b" />
 
 ### Listado de estudiantes de un mismo curso.
-<img width="1877" height="767" alt="image" src="https://github.com/user-attachments/assets/8efedfad-8001-482a-be99-d428a99b8363" />
+<img width="1877" height="767" alt="Captura de pantalla 2026-07-03 174953" src="https://github.com/user-attachments/assets/a03a5b64-c062-4ea5-86ea-2a91ffc5a6f9" />
 
 ### Asignación de docentes y materias.
-<img width="1918" height="870" alt="image" src="https://github.com/user-attachments/assets/776a634d-687c-4829-bce6-d0a35ad6d201" />
+<img width="1918" height="870" alt="Captura de pantalla 2026-07-03 175105" src="https://github.com/user-attachments/assets/f0958447-3410-4789-b413-9742bd66f32c" />
 
 ### Generación de reportes de calificaciones PDF
-<img width="1902" height="862" alt="image" src="https://github.com/user-attachments/assets/bbd578c8-a28e-490d-8dbf-fa9e6228947f" />
+<img width="1902" height="862" alt="Captura de pantalla 2026-07-03 174706" src="https://github.com/user-attachments/assets/2d388422-5a7f-4d03-9c8c-44e2962695df" />
 
 # :heavy_check_mark: Tecnologías utilizadas
 - Next.js `16.0.7`
