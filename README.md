@@ -36,6 +36,8 @@ una experiencia de uso estable, eficiente e intuitiva, estableciendo una base s�
 - Express
 
 
-#En caso de requerir acceso al sistema comunicarse con migo mediante mis contactos.
-📧: e3090042@gmail.com
-📞: 0987652536
+# En caso de requerir acceso al sistema comunicarse con migo mediante mis contactos.
+- 📧: e3090042@gmail.com
+- 📞: 0987652536
+# Link de despliegue
+- https://school-system-vd-git-main-dwp2.vercel.app/login
