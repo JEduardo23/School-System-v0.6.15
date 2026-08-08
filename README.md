@@ -34,3 +34,8 @@ una experiencia de uso estable, eficiente e intuitiva, estableciendo una base s�
 - Typescript `5.x`
 - Tailwind CSS `4.x` 
 - Express
+
+
+#En caso de requerir acceso al sistema comunicarse con migo mediante mis contactos.
+📧: e3090042@gmail.com
+📞: 0987652536
